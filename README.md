@@ -16,7 +16,11 @@ In Settings → Pages select Deploy from a branch, main, / (root). Confirm the d
 
 ## Limitations
 
-Requires internet access to load runtime and source; verb conjugation and full morphological parsing are not supported.
+Requires internet access to load the Python runtime; verb conjugation and full morphological parsing are not supported.
+
+## Reproducible engine
+
+The Python engine is bundled from a fixed upstream commit; see [vendor provenance](vendor/README.md). Run `python -m unittest discover -s tests -v` for the integration checks. These tests exercise the bundled Python code, not the browser runtime.
 
 ## Manual smoke check
 
